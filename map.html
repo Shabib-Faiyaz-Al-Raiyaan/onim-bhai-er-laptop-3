@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>MAP IN JS</p>
+    <P id="result1"></P>
+     <P id="result2"></P>
+
+     <script>
+        let numbers=[100,200,22,45,60]
+
+       function multiplynumberby10(){
+         return num * 10;
+        
+       }
+         function square(num){
+             return num * num;
+         }
+         let newNUMBERS=numbers.map(multiplynumberby10)
+         document.getElementById("result1").innerHTML=newNUMBERS
+
+         let squaredNUMBERS=numbers.map(multiplynumberby10)
+         document.getElementById("result2").innerHTML=squaredNUMBERS
+
+
+         
+            
+        
+
+     </script>
+</body>
+</html>

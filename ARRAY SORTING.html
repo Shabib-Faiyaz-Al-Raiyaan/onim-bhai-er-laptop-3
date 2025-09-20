@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Click button to reverse,ascending and descending order</p>
+    <button onclick="descending()"> descending order</button>
+    <button onclick="ascending()">ascending order</button>
+    <button onclick="reverse()">reverse order</button>
+    <p id="result"></p>
+
+    <script>
+        let points = [ 20,30,22,100,50,66,7007,10000,2]
+        document.getElementById("result").innerHTML=points;
+        function reverse(){
+            points.reverse()
+             document.getElementById("result").innerHTML=points;
+        }
+        function ascending(){
+            points.sort(function(a,b){return a-b})
+            document.getElementById("result").innerHTML=points;
+
+        }
+        function descending(){
+             points.sort(function(a,b){return b-a})
+            document.getElementById("result").innerHTML=points;
+
+        }
+    </script>
+</body>
+</html>
